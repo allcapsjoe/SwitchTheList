@@ -1,5 +1,5 @@
 /*
- author: joe apple
+ author: JOE Apple
 */
 
 html {
@@ -22,9 +22,9 @@ body {
 	                  transparent 75%, transparent);
 	-pie-background: linear-gradient(45deg, rgba(255, 255, 255, .2) 25%, transparent 25%,
 	                 transparent 50%, rgba(255, 255, 255, .2) 50%, rgba(255, 255, 255, .2) 75%,
-	                 transparent 75%, transparent) 0 0 / 50px 50px #ac0;	
+	                 transparent 75%, transparent) 0 0 / 50px 50px #ac0;
 	}
-	
+
 #footer {
   	position: absolute;
   	bottom: 0;
@@ -34,12 +34,12 @@ body {
   	height: 60px;
   	background-color: #f5f5f5;
 	}
-	
+
 #footer p{
 	margin-top:20px;
 	width:200px;
 	}
-	
+
 .row,.boxdiv{margin-bottom:10px;}
 
 span.adv-opt-title{cursor: pointer;}
@@ -49,17 +49,17 @@ span.adv-opt-title{cursor: pointer;}
 #results-inner{display:none;}
 
 .copy-row{height:32px;}
-	
+
 .copy-span{
 	margin-top:2px;
 	height:32px;
 	}
-	
+
 .btn-copy{
 	margin-top: 0;
 	opacity: 0;
 	}
-	
+
 .alert-copied,
 .alert-warned{display:none;}
 
