@@ -2,6 +2,25 @@
  * @author JOE Apple
  */
  $(document).ready(function (){
+	var clipboard = new ClipboardJS(".btn-copy");
+
+	clipboard.on("success", function (e) {
+	  $(".alert-copied")
+		.show()
+		.addClass("animated fadeInLeft")
+		.one(
+		  "webkitAnimationEnd mozAnimationEnd MSAnimationEnd oanimationend animationend",
+		  function () {
+			$(this).removeClass("animated fadeInLeft");
+		  }
+		)
+		.delay(2500)
+		.fadeOut("slow");
+	});
+  
+
+
+
 			$("#doitagain").click(function() {
 				$("#cblock").toggle();
 				$("#thebox").addClass("flipInX").toggle().val('').one('webkitAnimationEnd oanimationend msAnimationEnd animationend',
@@ -73,15 +92,6 @@
 			});
 
 
-			$('.btn-copy').zclip({
-				path:'js/ZeroClipboard.swf',
-				copy:function(){return $("#thebox").val();},
-				afterCopy:function(){
-						$(".alert-copied").show().addClass("animated fadeInLeft").one('webkitAnimationEnd mozAnimationEnd MSAnimationEnd oanimationend animationend', function(){
-      							$(this).removeClass("animated fadeInLeft");
-    						}).delay(1500).fadeOut("slow");
-
-				}
-			});
+	
 
 		 });
