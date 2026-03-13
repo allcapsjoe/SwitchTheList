@@ -4,7 +4,7 @@ SwitchTheList is a static browser tool for converting comma-delimited text to ne
 
 ## Live Site
 
-- https://tools.ALLCAPSJOE.com/switchthelist/
+- https://tools.allcapsjoe.com/switch-the-list/
 
 ## What It Does
 
@@ -23,4 +23,5 @@ This is a mature single-purpose utility site. The codebase is intentionally simp
 ## License
 
 MIT
+
 
